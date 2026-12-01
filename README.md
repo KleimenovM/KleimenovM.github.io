@@ -21,6 +21,12 @@ bundle exec jekyll build
 
 The generated website is written to `_site/`, which is ignored by Git. Restart the preview server after changing `_config.yml`.
 
+If `/usr/local/bin/bundle` reports a missing `/usr/bin/ruby3.2`, run the project-local Bundler from the repository root. On the Ruby 3.3 setup with gems already installed under `vendor/bundle`, use this command to start the preview:
+
+```sh
+vendor/bundle/ruby/3.3.0/bin/bundle exec jekyll serve
+```
+
 ## Shared navigation and layout
 
 - `_includes/navigation.html` is the single sidebar used by every page. Edit its links, name, or profile photo once to update all pages.
